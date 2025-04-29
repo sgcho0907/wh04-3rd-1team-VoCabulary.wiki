@@ -125,7 +125,7 @@ x = x + 1   # Compensate for border
 - 상수
     - **밑줄을 포함하는 대문자** 표기법 사용
 - Boolean 타입의 변수
-    - is 라는 접두사(prefix)  사용
+    - **is 접두사(prefix)**  사용
 ```python
 is_human = True    # 사람인지 아닌지
 is_animal = False  # 동물인지 아닌지
