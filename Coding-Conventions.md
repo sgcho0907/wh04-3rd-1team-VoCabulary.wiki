@@ -364,7 +364,7 @@ if greeting:
 - 파라미터와 반환값에 대한 정보를 주석문에 명시하며, 구성은 다음과 같다.
     - 첫 줄에는 함수의 기능을 요약하여 설명한다.
     - 다음으로 파라미터 정보를 설명한다.
-    - 마지막에 반환값 정보를 설명한다
+    - 마지막에 반환값 정보를 설명한다.
 
 ```py
 # Wrong
@@ -395,26 +395,26 @@ def create_producer(server_ip: str, port: str) -> KafkaProducer:
 ```py
 # Wrong
 def process_messages(url, data, port):
-		# 코드
+    # 코드
 
 # Useful
 def process_messages(url: str, data: dict=None, port: int=7777):
-		# 코드
+    # 코드
 ```
 
 
 ### 함수 네이밍 규칙
 
 - 함수명은 '동사_명사'의 형태로 작성한다.
-- 동사는 현재시제를 사용한다.
+- 동사의 형태는 기본형으로 작성한다.
 ```py
 # Wrong
 def button_tapped():
-		# 코드
+    # 코드
 
 # Useful
 def tap_button():
-		# 코드
+    # 코드
 ```
 
 ### 변수 네이밍 규칙
