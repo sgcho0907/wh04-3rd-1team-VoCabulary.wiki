@@ -122,10 +122,7 @@ x = x + 1   # Compensate for border
     - **CapWord** 표기법 사용
 - 함수, 메소드, 변수
     - **snake_case** 표기법 사용
-- 상수
-    - **밑줄을 포함하는 대문자** 표기법 사용
-- Boolean 타입의 변수
-    - **is 접두사(prefix)**  사용
+    - Boolean 타입의 변수: **is 접두사(prefix)**  사용
 ```python
 is_human = True    # 사람인지 아닌지
 is_animal = False  # 동물인지 아닌지
@@ -133,5 +130,8 @@ is_exist = True    # 존재하는지 안하는지
 is_final_data = False  # 마지막 데이터인지 아닌지
 ...
 ```
+- 상수
+    - **밑줄을 포함하는 대문자** 표기법 사용
+
 
 ---
