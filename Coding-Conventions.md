@@ -383,14 +383,14 @@ def create_producer(server_ip, port):
 
 # Useful
 def create_producer(server_ip: str, port: str) -> KafkaProducer:
-		"""
-		Kafka Producer를 생성한다.
+    """
+    Kafka Producer를 생성한다.
 		
-		:param server_ip: 서버 IP
-		:param port: 서버 포트
+    :param server_ip: 서버 IP
+    :param port: 서버 포트
 		
-		:return: IP, 포트에 맞는 KafkaProducer 객체
-		"""
+    :return: IP, 포트에 맞는 KafkaProducer 객체
+    """
     return KafkaProducer(
         bootstrap_servers=f"{server_ip}:{port}",
         value_serializer=lambda v: json.dumps(v).encode("utf-8")
