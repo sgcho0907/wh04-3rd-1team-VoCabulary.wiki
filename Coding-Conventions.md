@@ -108,16 +108,20 @@ x = x + 1   # Compensate for border
 - B (single uppercase letter): 단일 대문자
 - lowercase: 소문자
 - **snake_case**: 밑줄을 포함하는 소문자 
-    - 모든 단어를 소문자로 표기하고, 단어를 언더바(_) 로 연결하는 방법
+    - 모든 단어를 **소문자**로 표기하고, 단어를 **언더바(_) 로 연결**하는 방법
     - 예) 'good_person', 'my_kakao_cake', 'i_am_developer'
 - UPPERCASE: 대문자
 - **UPPER_CASE_WITH_UNDERSCORES**: 밑줄을 포함하는 대문자
+    - 모든 단어를 **대문자**로 표기하고, 단어를 **언더바(_) 로 연결**하는 방법
+    - 예) 'FILE_PATH', 'SAVE_PATH', 'API_URL'
 - **CapWords**: 각 단어의 첫 글자는 대문자 
+    - 각 단어의 첫 글자를 **대문자**로 표기하고, 단어를 **공백 없이 연결**하는 방법
+
 ...
 
 - **'l'(소문자 엘), 'O'(대문자 오), 'I'(대문자 아이)는 단일 문자 변수 이름으로 절대 사용 금지**
 
-### ✔ 주 사용 이름규칙
+### ✔ 주 사용 네이밍 스타일
 - 클래스
     - **CapWord** 표기법 사용
 - 함수, 메소드, 변수
