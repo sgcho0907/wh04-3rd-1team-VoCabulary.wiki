@@ -354,4 +354,81 @@ if greeting is True:
 if greeting:
 ```
 
+# 🙌 자체 가이드라인 (*PEP 8 가이드 아님)
 
+## 네이밍 스타일 - 함수·메소드, 변수
+
+### 함수 정의 규칙
+- 함수 또는 메소드를 정의하는 경우, 파라미터 타입과 반환값을 명시한다. 
+    - ex) def verb_object(param: 타입) -> 반환값 
+- 파라미터와 반환값에 대한 정보를 주석문에 명시하며, 구성은 다음과 같다.
+    - 첫 줄에는 함수의 기능을 요약하여 설명한다.
+    - 다음으로 파라미터 정보를 설명한다.
+    - 마지막에 반환값 정보를 설명한다
+
+```py
+# Wrong
+def create_producer(server_ip, port):
+    return KafkaProducer(
+        bootstrap_servers=f"{server_ip}:{port}",
+        value_serializer=lambda v: json.dumps(v).encode("utf-8")
+    )
+
+# Useful
+def create_producer(server_ip: str, port: str) -> KafkaProducer:
+		"""
+		Kafka Producer를 생성한다.
+		
+		:param server_ip: 서버 IP
+		:param port: 서버 포트
+		
+		:return: IP, 포트에 맞는 KafkaProducer 객체
+		"""
+    return KafkaProducer(
+        bootstrap_servers=f"{server_ip}:{port}",
+        value_serializer=lambda v: json.dumps(v).encode("utf-8")
+    )
+```
+
+- optional 파라미터인 경우, 파라미터에 `=None`을 명시한다.
+- default 값이 있는 파라미터인 경우, 파라미터에 해당 값을 명시한다.
+```py
+# Wrong
+def process_messages(url, data, port):
+		# 코드
+
+# Useful
+def process_messages(url: str, data: dict=None, port: int=7777):
+		# 코드
+```
+
+
+### 함수 네이밍 규칙
+
+- 함수명은 '동사_명사'의 형태로 작성한다.
+- 동사는 현재시제를 사용한다.
+```py
+# Wrong
+def button_tapped():
+		# 코드
+
+# Useful
+def tap_button():
+		# 코드
+```
+
+### 변수 네이밍 규칙
+
+- 변수명은 '동사_명사' 또는 '명사_명사'의 형태로 작성한다.
+- 동사의 형태는 과거분사(-ed)로 작성한다.
+    - Boolean 타입(True, False)의 경우, 동사의 형태는 수동태(-ed)로 작성한다.
+```py
+# Wrong
+texting_data = "abcde"
+button_tap = True
+
+# Useful
+texted_data = "abcde"
+text_data = "abcde"
+is_button_tapped = True
+```
