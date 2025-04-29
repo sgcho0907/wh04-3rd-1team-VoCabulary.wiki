@@ -48,9 +48,7 @@
 ```py
 <type>: <subject>  - Subject line
 ```
-![image](https://github.com/user-attachments/assets/2e9e3870-72a6-485a-847d-8e256325acb3)
-
-### Subject line의 type 에 올 수 있는 표현들
+### 📌 Subject line의 type 에 올 수 있는 표현들
 ```py
 <type>
 feat (feature): 새로운 기능을 추가할 때
@@ -64,12 +62,19 @@ rename: 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
 Remove: 파일을 삭제하는 작업만 수행한 경우
 lib: 라이브러리 추가 및 업데이트
 config: 환경변수, 세팅 등
-
 ```
-## 📢 예시
+
+### 📌 Subject line 예시 (우아한형제들)
+
+![image](https://github.com/user-attachments/assets/2e9e3870-72a6-485a-847d-8e256325acb3)
+
+
+
+
+## 📢 전체 Commit & PR 메시지 예시
 
 ### 📌 예시 - 신규 기능 추가
-- AngularJs Git Commit Message 문서의 예시에서 커스텀했으며, 주석에 부분별 해석을 작성함.
+- AngularJs Git Commit Message 문서의 예시에서 커스텀했으며, 주석으로 부분별 해석을 작성함.
 ```py 
 feat: onUrlChange event (popstate/hashchange/polling)  # onUrlChange event 기능 추가
 
