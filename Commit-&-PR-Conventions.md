@@ -1,16 +1,16 @@
 
-# Commit & PR Conventions
+# 🚬 Commit & PR Conventions
 
 > [https://creampuffy.tistory.com/129#1. 커밋 메시지 컨벤션의 필요성-1](https://creampuffy.tistory.com/129#1.%20%EC%BB%A4%EB%B0%8B%20%EB%A9%94%EC%8B%9C%EC%A7%80%20%EC%BB%A8%EB%B2%A4%EC%85%98%EC%9D%98%20%ED%95%84%EC%9A%94%EC%84%B1-1) 우아한테크코스 Commit Log 컨벤션, AngularJS Git Commit Message 컨벤션 참고
 
-## 메시지 포맷
+## 📢 메시지 포맷
 - <type>은 영어로 작성, 그 외 한글 작성 가능
 - 일부 예외를 제외하면 대부분 70자 이내로 Subject line을 작성 
 - 첫문자를 대문자로 작성하지 않음
 - 메시지 끝에 . 을 사용하지 않음
 - 영어의 경우, **명령형, 현재 시제로** 작성
 
-### Commit 메세지 포맷
+### 📌 Commit 메세지 포맷
 ```py
 <type>: <subject> - Subject line
 - Message body: 없음
@@ -28,7 +28,7 @@
     3. 70자를 넘기면 줄바꿈한다.
 ```
 
-### PR 메시지 포맷
+### 📌 PR 메시지 포맷
 ```py
 <type>: <subject> - Subject line
 
@@ -48,9 +48,9 @@
 ```
 
 
-## Subject line 
+## 📢 Subject line 
 
-### Subject line 구성 상세
+### 📌 Subject line 구성 상세
 ```py
 <type>: <subject>  - Subject line
 ```
@@ -72,9 +72,9 @@ lib: 라이브러리 추가 및 업데이트
 config: 환경변수, 세팅 등
 
 ```
-## 예시
+## 📢 예시
 
-### 예시 - 신규 기능 추가
+### 📌 예시 - 신규 기능 추가
 - AngularJs Git Commit Message 문서의 예시에서 커스텀했으며, 주석에 부분별 해석을 작성함.
 ```py 
 feat: onUrlChange event (popstate/hashchange/polling)  # onUrlChange event 기능 추가
@@ -88,7 +88,7 @@ Breaks onHashChange, which was removed (use onUrlChange instead) # onHashChange 
 
 ```
 
-### 예시 - 오류 수정
+### 📌 예시 - 오류 수정
 ```
 fix: couple of unit tests for IE9  # 익스플로러 9버전에 대한 일부 단위 테스트 수정
 
@@ -100,7 +100,7 @@ Closes #392   # footer에서 이 Commit을 통해 종결된 이슈를 Closes #{�
 Breaks foo.bar api, foo.baz should be used instead  # foo.bar라는 api가 더이상 사용 불가, foo.baz 대체 사용 안내 
 ```
 
-### 예시 - 단순 수정
+### 📌 예시 - 단순 수정
 ```py
 style: add couple of missing semi colons  # 포맷팅에 대한 단순 수정-누락된 세미콜론 추가, 불필요할 경우 body, footer 생략됨
 ```
