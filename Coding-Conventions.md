@@ -72,7 +72,7 @@ from numpy import squre, sign
 ## 🚩 표현식과 명령문에서의 공백
 
 ### ✔ 공백 추가를 피해야 하는 상황
-- (), {}, [] 바로 안쪽
+- 1. (), {}, [] 바로 안쪽
 
 ```bash
 # Wrong
@@ -82,13 +82,105 @@ from numpy import squre, sign
 [1, 2, lst[3]]
 ```
 
+- 2. 쉼표와 그 뒤에 오는 닫는 괄호 사이
+```bash
+# Wrong
+t = (1, )
+ 
+# Correct
+t = (1,)
+````
+
+- 3. 쉼표, 세미콜론, 콜론 바로 앞
+```bash
+# Wrong
+if x == 3 :
+    return x, y
+ 
+# Correct
+if x == 3:
+    return x, y
+````
+
+- 4. 함수 호출 시 인자 목록을 시작하는 여는 괄호 바로 앞
+```bash
+# Wrong
+func (100)
+ 
+# Correct
+func(100)
+````
+
+- 5. 인덱싱이나 슬라이싱을 시작하는 여는 괄호 바로 앞
+```bash
+# Wrong
+dct ['key'] = 1st [index]
+ 
+# Correct
+dct['key'] = 1st[index]
+````
+
+- 6. 연산자끼리 정렬하기 위해 여러 개의 공백 사용
+```bash
+# Wrong
+x             = 1
+y             = 2
+long_variable = 3
+ 
+# Correct
+x = 1
+y = 2
+long_variable = 3
+````
+
+- 다음 연산자들은 항상 단일 공백으로 둘러싸야 한다.
+    - 1. 대입이나 복합대입연산자 (=, +=, -= 등)
+    - 2. 비교 연산자 (==, <, <=, >, >=, is, in 등)
+    - 3. 논리 연산자 (and, or, not)
+
+- 우선 순위가 다른 연산자들을 사용하는 경우 **우선 순위가 낮은 연산자 주위에 공백 사용**
+- **연산자의 양쪽에 같은 개수의 공백을 사용**
+```bash
+# Wrong
+i=i+1
+total +=1
+x = x * 2 - 1
+result = x * x + y * y
+c = (a + b) * (a - b)
+
+# Correct
+i = i + 1
+total += 1
+x = x*2 - 1
+result = x*x + y*y
+c = (a+b) * (a-b)
+```
+
+- 키워드 인자 혹은 디폴트 파라미터 값을 나타낼 때는 = 앞뒤로 공백을 사용하지 않아야 한다.
+```bash
+# Wrong
+def complex(real, imag = 0.0):
+    return magic(r = real, i = imag)
+
+
+# Correct
+def complex(real, imag=0.0):
+    return magic(r=real, i=imag)
+```
+
+### ✔ 후행 쉼표를 사용하는 경우
+- 요소가 한 개인 튜플을 만들 때 필수인 경우를 제외하면, 후행 쉼표는 보통 선택사항이다.
+
+- 버전 관리 
+
+
 ---
 
 ## 🚩 Comments
 
 ### ✔ 주석
 
-- 코드와 맞지 않는 주석은 없는게 낫다. 항상 최신 상태로 유지해야한다. 인라인 주석은 가능한 사용하지 않는다. 사용한다면 # 과 하나의 공백으로 시작
+- 코드와 맞지 않는 주석은 없는 게 낫다. 항상 최신 상태로 유지해야 한다. 인라인 주석은 가능한 사용하지 않는다. 사용한다면 # 과 하나의 공백으로 시작
 
 ```bash
 # Wrong
@@ -137,5 +229,20 @@ is_final_data = False  # 마지막 데이터인지 아닌지
 - 상수
     - **밑줄을 포함하는 대문자** 표기법 사용
 
-
 ---
+
+## 🚩 Programming Recommendations
+
+### ✔ 일반적인 네이밍 스타일
+- None과 같은 singletons에 대한 비교는 ==를 사용하지 않고 **is**, **is not**으로 한다.
+
+```bash
+class Foo(): 
+    def __eq__(self, obj):
+        return obj is None
+
+foo = Foo()
+
+print(foo == None) # True
+print(foo is None) # False
+````
