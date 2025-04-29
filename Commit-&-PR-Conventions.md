@@ -71,7 +71,7 @@ config: 환경변수, 세팅 등
 
 
 
-## 📢 전체 Commit & PR 메시지 예시
+## 📢 Commit & PR 메시지 예시
 
 ### 📌 예시 - 신규 기능 추가
 - AngularJs Git Commit Message 문서의 예시에서 커스텀했으며, 주석으로 부분별 해석을 작성함.
