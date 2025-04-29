@@ -50,7 +50,7 @@
 ```
 ![image](https://github.com/user-attachments/assets/2e9e3870-72a6-485a-847d-8e256325acb3)
 
-### Subject line의 <type> 에 올 수 있는 표현들
+### Subject line의 type 에 올 수 있는 표현들
 ```py
 <type>
 feat (feature): 새로운 기능을 추가할 때
