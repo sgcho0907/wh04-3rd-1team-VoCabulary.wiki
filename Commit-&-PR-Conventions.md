@@ -13,13 +13,13 @@
 ### 📌 Commit 메세지 포맷
 ```py
 <type>: <subject> - Subject line
-- Message body: 없음
-- Message footer: 없음
 
 1. **Subject line**
     1. 변경 사항에 대한 간단한 설명.
     2. 70자를 넘기지 않도록 한다.
     3. 명령형 현재 시제로 작성한다.
+2. **Message body** (없음)
+3. **Message footer** (없음)
 ```
 
 ### 📌 PR 메시지 포맷
