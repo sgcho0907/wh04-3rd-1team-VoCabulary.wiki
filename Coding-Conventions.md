@@ -82,16 +82,50 @@ from numpy import squre, sign
 [1, 2, lst[3]]
 ```
 
-### ✔ 이름 규칙(Naming Rules) - 변수, 함수, 클래스, 메소드 등
+---
 
-- snake_case (스네이크 케이스)
+## 🚩 Comments
+
+### ✔ 주석
+
+- 코드와 맞지 않는 주석은 없는게 낫다. 항상 최신 상태로 유지해야한다. 인라인 주석은 가능한 사용하지 않는다. 사용한다면 # 과 하나의 공백으로 시작
+
+```bash
+# Wrong
+x = x + 1   # Increment x
+ 
+# Useful
+# 어떤 목적인지에 대한 주석
+x = x + 1   # Compensate for border
+```
+
+---
+
+## 🚩 Naming Conventions
+
+### ✔ 일반적인 네이밍 스타일
+- b (single lowercase letter): 단일 소문자
+- B (single uppercase letter): 단일 대문자
+- lowercase: 소문자
+- **snake_case**: 밑줄을 포함하는 소문자 
     - 모든 단어를 소문자로 표기하고, 단어를 언더바(_) 로 연결하는 방법
     - 예) 'good_person', 'my_kakao_cake', 'i_am_developer'
+- UPPERCASE: 대문자
+- **UPPER_CASE_WITH_UNDERSCORES**: 밑줄을 포함하는 대문자
+- **CapWords**: 각 단어의 첫 글자는 대문자 
+...
 
+- **'l'(소문자 엘), 'O'(대문자 오), 'I'(대문자 아이)는 단일 문자 변수 이름으로 절대 사용 금지**
 
-- Boolean 타입의 변수 작명규칙
+### ✔ 주 사용 이름규칙
+- 클래스
+    - **CapWord** 표기법 사용
+- 함수, 메소드, 변수
+    - **snake_case** 표기법 사용
+- 상수
+    - **밑줄을 포함하는 대문자** 표기법 사용
+- Boolean 타입의 변수
     - is 라는 접두사(prefix)  사용
-
 ```python
 is_human = True    # 사람인지 아닌지
 is_animal = False  # 동물인지 아닌지
