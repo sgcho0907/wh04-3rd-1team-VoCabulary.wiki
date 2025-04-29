@@ -58,6 +58,23 @@ import numpy
 from numpy import squre, sign
 ```
 
+- 라이브러리를 다음과 같이 그룹화한다. 
+    - 표준 라이브러리
+    - 서드파티 
+    - 내 프로젝트
+- 라이브러리 기재 순서는 표준 라이브러리 → 서드파티 → 내 프로젝트 순으로 한다.
+- 각 그룹 사이에는 빈 줄을 삽입한다.
+
+```py
+import os # 표준
+import sys # 표준
+
+import numpy as np # 서드파티
+
+from myproject.utils import helper # 내 프로젝트
+
+```
+
 ---
 
 ## 🚩 String Quotes
