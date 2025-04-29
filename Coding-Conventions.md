@@ -1,6 +1,6 @@
 
 
-# `PEP 8` 가이드라인
+# 📃 `PEP 8` 가이드라인
 
 > https://icedhotchoco.tistory.com/entry/PEP-8
 
@@ -19,7 +19,7 @@
 - docstring(””” “””) 또는 주석은 72자로 제한
 - 줄바꿈 시에 연산자는 피연산자의 앞에 작성
 
-```bash
+```py
 # Wrong
 # 연산자와 피연산자가 멀리 떨어져있다
 income = (gross_wages +
@@ -46,7 +46,7 @@ income = (gross_wages
 
 - import 문은 분리된 줄에 있어야 한다
 
-```bash
+```py
 # Wrong
 import pandas, numpy
  
@@ -72,9 +72,9 @@ from numpy import squre, sign
 ## 🚩 표현식과 명령문에서의 공백
 
 ### ✔ 공백 추가를 피해야 하는 상황
-- 1. (), {}, [] 바로 안쪽
+- (), {}, [] 바로 안쪽
 
-```bash
+```py
 # Wrong
 [ 1, 2, lst[ 3 ] ]
  
@@ -82,17 +82,17 @@ from numpy import squre, sign
 [1, 2, lst[3]]
 ```
 
-- 2. 쉼표와 그 뒤에 오는 닫는 괄호 사이
-```bash
+- 쉼표와 그 뒤에 오는 닫는 괄호 사이
+```py
 # Wrong
 t = (1, )
  
 # Correct
 t = (1,)
-````
+```
 
-- 3. 쉼표, 세미콜론, 콜론 바로 앞
-```bash
+- 쉼표, 세미콜론, 콜론 바로 앞
+```py
 # Wrong
 if x == 3 :
     return x, y
@@ -100,18 +100,18 @@ if x == 3 :
 # Correct
 if x == 3:
     return x, y
-````
+```
 
-- 4. 함수 호출 시 인자 목록을 시작하는 여는 괄호 바로 앞
-```bash
+- 함수 호출 시 인자 목록을 시작하는 여는 괄호 바로 앞
+```py
 # Wrong
 func (100)
  
 # Correct
 func(100)
-````
+```
 
-- 5. 인덱싱이나 슬라이싱을 시작하는 여는 괄호 바로 앞
+- 인덱싱이나 슬라이싱을 시작하는 여는 괄호 바로 앞
 ```bash
 # Wrong
 dct ['key'] = 1st [index]
@@ -120,8 +120,8 @@ dct ['key'] = 1st [index]
 dct['key'] = 1st[index]
 ````
 
-- 6. 연산자끼리 정렬하기 위해 여러 개의 공백 사용
-```bash
+- 연산자끼리 정렬하기 위해 여러 개의 공백 사용
+```py
 # Wrong
 x             = 1
 y             = 2
@@ -131,16 +131,16 @@ long_variable = 3
 x = 1
 y = 2
 long_variable = 3
-````
+```
 
 - 다음 연산자들은 항상 단일 공백으로 둘러싸야 한다.
-    - 1. 대입이나 복합대입연산자 (=, +=, -= 등)
-    - 2. 비교 연산자 (==, <, <=, >, >=, is, in 등)
-    - 3. 논리 연산자 (and, or, not)
+    - 대입이나 복합대입연산자 (=, +=, -= 등)
+    - 비교 연산자 (==, <, <=, >, >=, is, in 등)
+    - 논리 연산자 (and, or, not)
 
-- 우선 순위가 다른 연산자들을 사용하는 경우 **우선 순위가 낮은 연산자 주위에 공백 사용**
-- **연산자의 양쪽에 같은 개수의 공백을 사용**
-```bash
+- 우선 순위가 다른 연산자들을 사용하는 경우 **우선 순위가 낮은 연산자 주위에 공백을 사용**해야 한다.
+- **연산자의 양쪽에 같은 개수의 공백을 사용**해야 한다.
+```py
 # Wrong
 i=i+1
 total +=1
@@ -156,8 +156,8 @@ result = x*x + y*y
 c = (a+b) * (a-b)
 ```
 
-- 키워드 인자 혹은 디폴트 파라미터 값을 나타낼 때는 = 앞뒤로 공백을 사용하지 않아야 한다.
-```bash
+- **키워드 인자** 혹은 **디폴트 파라미터** 값을 나타낼 때는 = 앞뒤로 공백을 사용하지 않아야 한다.
+```py
 # Wrong
 def complex(real, imag = 0.0):
     return magic(r = real, i = imag)
@@ -168,11 +168,28 @@ def complex(real, imag=0.0):
     return magic(r=real, i=imag)
 ```
 
+---
+
+## 🚩 When to Use Trailing Commas
+
 ### ✔ 후행 쉼표를 사용하는 경우
 - 요소가 한 개인 튜플을 만들 때 필수인 경우를 제외하면, 후행 쉼표는 보통 선택사항이다.
+- 버전 관리 시스템 등에서 항목들의 목록이 나중에 확장될지도 모를 때를 대비한다.
 
-- 버전 관리 
+```py
+# Wrong
+FILES = ['setup.cfg', 'tox.ini',]
+initialize(FILES, error=True,)
 
+# Correct
+FILES = [
+    'setup.cfg', 
+    'tox.ini',
+    ]
+initialize(FILES, 
+           error=True,
+           )
+```
 
 ---
 
@@ -180,9 +197,10 @@ def complex(real, imag=0.0):
 
 ### ✔ 주석
 
-- 코드와 맞지 않는 주석은 없는 게 낫다. 항상 최신 상태로 유지해야 한다. 인라인 주석은 가능한 사용하지 않는다. 사용한다면 # 과 하나의 공백으로 시작
+- 코드와 맞지 않는 주석은 없는 게 낫다. 항상 최신 상태로 유지해야 한다. 
+- 인라인 주석은 가능한 사용하지 않는다. 사용한다면 # 과 하나의 공백으로 시작
 
-```bash
+```py
 # Wrong
 x = x + 1   # Increment x
  
@@ -233,10 +251,10 @@ is_final_data = False  # 마지막 데이터인지 아닌지
 
 ## 🚩 Programming Recommendations
 
-### ✔ 일반적인 네이밍 스타일
+### ✔ 프로그래밍 권장사항
 - None과 같은 singletons에 대한 비교는 ==를 사용하지 않고 **is**, **is not**으로 한다.
 
-```bash
+```py
 class Foo(): 
     def __eq__(self, obj):
         return obj is None
@@ -245,4 +263,78 @@ foo = Foo()
 
 print(foo == None) # True
 print(foo is None) # False
-````
+```
+
+- **not...is 보다 is not 연산자를 사용**해야 한다.
+
+```py
+# Wrong
+if not foo is None:
+
+# Correct
+if foo is not None:
+```
+
+- 식별자에 직접 람다 표현을 대입하는 대신 **항상 def 구문을 사용**해야 한다.
+
+```py
+# Wrong
+f = lambda x: x * 2
+
+# Correct
+def f(x):
+    return x * 2
+```
+
+- 예외처리를 할 때 **가능하다면 특정 예외를 언급**해야 한다.
+
+- try / except 구문의 **try 는 필요한 최소의 코드로 제한**해야 한다.
+
+- 함수 안에서 return 문은 반환할 값이 없는 경우 **명시적으로 return None을 사용**해야 한다.
+```py
+# Wrong
+def foo(x):
+    if x >= 0:
+        return math.sqrt(x)
+
+def bar(x):
+    if x < 0:
+        return
+    return math.sqrt(x)
+
+# Correct
+def foo(x):
+    if x >= 0:
+        return math.sqrt(x)
+    else: 
+        return None
+
+def bar(x):
+    if x < 0:
+        return None
+    return math.sqrt(x)
+```
+
+- 접두사와 접미사를 확인하기 위해 문자열 슬라이싱보다는 **.startswith() 와 .endswith()를 사용**해야 한다. 직관적이고 에러가 적다.
+
+```py
+# Wrong
+if foo[:3] == 'abc':
+
+# Correct
+if foo.startswith('abc'):
+```
+
+- **불리언 값의 비교는 == 연산자를 이용해 True나 False와 비교하지 않아야 한다.**
+```py
+# No
+if greeting == True:
+
+# No
+if greeting is True:
+
+# Yes
+if greeting:
+```
+
+
