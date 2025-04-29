@@ -72,9 +72,9 @@ config: 환경변수, 세팅 등
 
 
 ## 📢 Commit & PR 메시지 예시
+- AngularJs Git Commit Message 문서의 예시에서 커스텀했으며, 주석으로 부분별 해석을 작성함.
 
 ### 📌 예시 - 신규 기능 추가
-- AngularJs Git Commit Message 문서의 예시에서 커스텀했으며, 주석으로 부분별 해석을 작성함.
 ```py 
 feat: onUrlChange event (popstate/hashchange/polling)  # onUrlChange event 기능 추가
 
@@ -101,7 +101,7 @@ Breaks foo.bar api, foo.baz should be used instead  # foo.bar라는 api가 더�
 
 ### 📌 예시 - 단순 수정
 ```py
-style: add couple of missing semi colons  # 포맷팅에 대한 단순 수정-누락된 세미콜론 추가, 불필요할 경우 body, footer 생략됨
+style: add couple of missing semi colons  # 포맷팅에 대한 단순 수정(누락된 세미콜론 추가), 불필요할 경우 body, footer 생략됨
 ```
 
 
