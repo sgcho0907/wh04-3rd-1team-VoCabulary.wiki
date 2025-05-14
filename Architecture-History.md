@@ -7,10 +7,11 @@
 
 ## Before the first mentoring session
 
-### 2025-05-01
+### 2025-05-01: Initial Plan
 ![WORKFLOW_250501](https://github.com/user-attachments/assets/472ad8bb-daa2-4a80-beef-07e12a23418b)
 
-
+### 2025-05-10: PROTOTYPE Plan FIXED
+![WORKFLOW_250510](https://github.com/user-attachments/assets/377021af-121f-451e-938c-61caa59ec9d4)
 
 
 ## After the first mentoring session
